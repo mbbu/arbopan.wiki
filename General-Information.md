@@ -24,9 +24,9 @@ This type of pangenome depicts the presence or absence of genes within a populat
 
 These are characterized by nodes and edges.
 
-** Nodes** are segments of genomic sequence
+**Nodes** are segments of genomic sequence
 
-** Edges** are used to dictate how the individual segments are joined together
+**Edges** are used to dictate how the individual segments are joined together
 
 More information can be found [here](https://github.com/vgteam/vg)
 
@@ -63,6 +63,11 @@ These graphs can have numerous applications including:
 Genomes reconstructed with a reference appear to be more similar to the reference than they actually are. Pan genomic reference systems can reduce this bias by enabling the direct relationship of new genomes to all those represented in the pangenome
 
 2. Standard pangenomics focus on the presence/absence of genes, and fail to pay attention to the variation between these sequences. Pan genomic graphs attempt to provide a precise model relating many genomes to each other at the base level. 
+
+
+### References
+1. [Vg](https://github.com/vgteam/vg)
+2. [Pangenome graphs](https://pubmed.ncbi.nlm.nih.gov/32453966/)
 
 
  
